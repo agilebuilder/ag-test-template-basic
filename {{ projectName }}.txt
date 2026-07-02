@@ -1,0 +1,2 @@
+Hello <%= projectName %>!
+Generated for project <%= projectName %>.

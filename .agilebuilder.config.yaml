@@ -1,0 +1,14 @@
+version: '1.0'
+name: template-basic
+description: Basic variable rendering with YAML config
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      message: Project name
+      required: true
+      default: my-app
